@@ -1,0 +1,2 @@
+# AnimalGPT-A-Retrieval-Augmented-Generation-RAG-Animal-Information-Chatbot
+AnimalGPT is a Retrieval-Augmented Generation (RAG) chatbot that answers questions about animals using a curated knowledge base. It uses Sentence Transformers for text embeddings, FAISS for retrieving relevant animal information, and FLAN-T5 to generate answers. The application provides an interactive interface built with Streamlit.
